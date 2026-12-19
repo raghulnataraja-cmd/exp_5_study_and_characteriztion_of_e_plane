@@ -55,10 +55,8 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/9173fd4e-47b1-423f-86e5-a9d2ba8ecb37" />
 
-
----
 
 ## Precautions
 
@@ -71,3 +69,5 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 ## Result
 
 The characteristics of the E-plane tee were studied.
+
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/06207243-9032-416d-abd8-12da7b37f9f0" />
